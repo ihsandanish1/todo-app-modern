@@ -1,7 +1,7 @@
 import { Edit2, FileEdit, SquarePen, Trash2 } from "lucide-react";
 import React, { useContext, useState } from "react";
 import SingleTodoItem from "./SingleTodoItem";
-import { todos } from "../data/todos";
+import { todos } from "../Data/todos";
 import { TodoContext } from "../context/TodoContext";
 
 const TodoList = () => {
